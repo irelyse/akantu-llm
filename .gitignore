@@ -23,3 +23,6 @@ runs/
 # Git worktrees
 .worktrees/
 .claude/worktrees/
+akantu/data/raw/
+akantu/data/interim/
+akantu/data/processed/
