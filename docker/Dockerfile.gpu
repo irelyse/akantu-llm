@@ -1,0 +1,9 @@
+# Hitamo TAG ikwiye kuri catalog.ngc.nvidia.com
+# cyangwa iyo README ya Megatron-LM igusaba
+ARG NGC_TAG
+FROM nvcr.io/nvidia/pytorch:${NGC_TAG}
+WORKDIR /workspace/akantu-llm
+COPY . .
+RUN pip install -e . && \
+    pip install sentencepiece tokenizers datasets
+CMD ["bash"]

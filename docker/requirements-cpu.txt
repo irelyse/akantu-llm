@@ -1,0 +1,8 @@
+sentencepiece
+tokenizers
+datasets
+numpy
+pandas
+tqdm
+pytest
+pyyaml
